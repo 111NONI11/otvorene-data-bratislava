@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kadirbek Nuray Altynbekqyzy">
+  <meta name="description" content="Semestrálny projekt o portáli otvorených dát hlavného mesta Bratislavy data.bratislava.sk">
+  <title>Úvod | Otvorené dáta Bratislavy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">{ }</span> Otvorené dáta Bratislavy</a>
+    <nav aria-label="Hlavná navigácia">
+    <ul class="menu">
+      <li><a href="index.html">Domov</a></li>
+      <li><a href="uvod.html" class="active" aria-current="page">Úvod</a></li>
+      <li><a href="stav.html">Súčasný stav</a></li>
+      <li><a href="future.html">Budúcnosť</a></li>
+      <li><a href="zaver.html">Záver</a></li>
+      <li><a href="literatura.html">Literatúra</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Úvod</h1>
+  <p class="lead">Otvorené dáta sú údaje, ktoré môže ktokoľvek voľne použiť, upraviť a ďalej šíriť. Mesto Bratislava ich zverejňuje na portáli data.bratislava.sk.</p>
+  <h2>Čo sú otvorené dáta</h2>
+  <p>Podľa definície Open Knowledge Foundation sú údaje <em>otvorené</em> vtedy, keď ich môže ktokoľvek slobodne pristupovať, používať, upravovať a zdieľať – najviac s podmienkou uviesť pôvod a zachovať otvorenosť <a class="cite" href="literatura.html#zdroj3" title="Zdroj [3]">[3]</a>. V praxi to znamená tri veci:</p>
+  <ul>
+    <li><strong>otvorená licencia</strong> – napríklad Creative Commons Uveďte pôvod 4.0 (CC BY 4.0) <a class="cite" href="literatura.html#zdroj16" title="Zdroj [16]">[16]</a>,</li>
+    <li><strong>strojovo čitateľný formát</strong> – CSV, GeoJSON alebo API namiesto naskenovaného PDF,</li>
+    <li><strong>bezplatný prístup</strong> cez internet, bez registrácie.</li>
+  </ul>
+
+  <h2>Prečo ich mesto zverejňuje</h2>
+  <p>Na Slovensku dáva občanom právo na informácie od úradov zákon č. 211/2000 Z. z. o slobodnom prístupe k informáciám <a class="cite" href="literatura.html#zdroj4" title="Zdroj [4]">[4]</a>. Európska únia ide ďalej: smernica (EÚ) 2019/1024 vyžaduje, aby verejný sektor sprístupňoval svoje údaje na opätovné použitie, pokiaľ možno otvorene a v strojovo čitateľnej podobe <a class="cite" href="literatura.html#zdroj5" title="Zdroj [5]">[5]</a>. Mesto tak zvyšuje transparentnosť, šetrí čas úradníkov pri odpovediach na žiadosti a dáva firmám, novinárom, študentom aj výskumníkom materiál na vlastné analýzy a aplikácie.</p>
+
+  <h2>Portál data.bratislava.sk</h2>
+  <p>Dátový portál hlavného mesta SR Bratislavy <a class="cite" href="literatura.html#zdroj1" title="Zdroj [1]">[1]</a> zhromažďuje údaje magistrátu, mestských organizácií aj ďalších inštitúcií na jednom mieste. Portál je postavený na platforme ArcGIS Hub <a class="cite" href="literatura.html#zdroj18" title="Zdroj [18]">[18]</a>, preto väčšina údajov má aj mapovú podobu a dá sa čítať cez API. Najviac údajov poskytuje Magistrát hlavného mesta a Metropolitný inštitút Bratislavy <a class="cite" href="literatura.html#zdroj9" title="Zdroj [9]">[9]</a>, ktorý pripravuje strategické a analytické podklady pre rozvoj mesta.</p>
+
+  <div class="two-col">
+    <div>
+      <h3>Čo na portáli nájdeme</h3>
+      <ul>
+        <li><strong>Katalóg údajov</strong> – vyhľadávanie podľa názvu, témy, typu a miesta na mape.</li>
+        <li><strong>Mapy</strong> – napríklad pasport cyklotrás <a class="cite" href="literatura.html#zdroj19" title="Zdroj [19]">[19]</a>.</li>
+        <li><strong>API</strong> – každý dataset sa dá stiahnuť aj automaticky, celý katalóg je dostupný vo formáte DCAT <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a>.</li>
+        <li><strong>Tematické stránky</strong> – napríklad stránka Obyvateľstvo <a class="cite" href="literatura.html#zdroj20" title="Zdroj [20]">[20]</a>.</li>
+      </ul>
+    </div>
+    <figure class="side">
+      <img src="images/portal_vyhladavanie.jpg" alt="Výsledky vyhľadávania slova obyvateľov na portáli: 108 výsledkov s filtrami a mapou" width="1280" height="760">
+      <figcaption>Vyhľadávanie v katalógu: na dotaz „obyvateľov“ portál vrátil 108 výsledkov <a class="cite" href="literatura.html#zdroj1" title="Zdroj [1]">[1]</a>.</figcaption>
+    </figure>
+  </div>
+
+  <h2>Cieľ tohto projektu</h2>
+  <p>V projekte opisujem, čo portál obsahuje dnes (<a href="stav.html">Súčasný stav</a>), ukazujem niekoľko skutočných údajov o Bratislave spracovaných do grafov a tabuliek a zamýšľam sa nad tým, kam sa otvorené dáta v meste posúvajú (<a href="future.html">Budúcnosť</a>). Všetky čísla sú prevzaté priamo z datasetov na portáli; odkazy sú v <a href="literatura.html">zozname literatúry</a>.</p>
+
+  <nav class="pager" aria-label="Ďalšia a predchádzajúca stránka">
+    <a href="index.html">&larr; Domov</a>
+    <a href="stav.html">Súčasný stav &rarr;</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Semestrálny projekt &middot; Autorka: Kadirbek Nuray Altynbekqyzy &middot; <a href="mailto:nuray.kadirbek@student.tuke.sk">nuray.kadirbek@student.tuke.sk</a></p>
+    <p>Údaje: <a href="https://data.bratislava.sk/">data.bratislava.sk</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY 4.0</a> &middot; Posledná aktualizácia: 16. 12. 2026</p>
+  </div>
+</footer>
+</body>
+</html>

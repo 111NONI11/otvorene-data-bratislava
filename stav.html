@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kadirbek Nuray Altynbekqyzy">
+  <meta name="description" content="Semestrálny projekt o portáli otvorených dát hlavného mesta Bratislavy data.bratislava.sk">
+  <title>Súčasný stav | Otvorené dáta Bratislavy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">{ }</span> Otvorené dáta Bratislavy</a>
+    <nav aria-label="Hlavná navigácia">
+    <ul class="menu">
+      <li><a href="index.html">Domov</a></li>
+      <li><a href="uvod.html">Úvod</a></li>
+      <li><a href="stav.html" class="active" aria-current="page">Súčasný stav</a></li>
+      <li><a href="future.html">Budúcnosť</a></li>
+      <li><a href="zaver.html">Záver</a></li>
+      <li><a href="literatura.html">Literatúra</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Súčasný stav</h1>
+  <p class="lead">Čo portál data.bratislava.sk obsahuje k 16. 12. 2026 a čo sa z jeho údajov dá zistiť o meste.</p>
+  <h2>Portál v číslach</h2>
+  <p>Verejný katalóg portálu <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a> obsahoval v deň spracovania <strong>741 položiek</strong>. Z nich 669 sú mapové vrstvy s údajmi, 49 aplikácií, 18 samostatných datasetov a niekoľko informačných stránok. Až <strong>720 položiek (97 %)</strong> je pod licenciou CC BY 4.0, ktorá dovoľuje údaje voľne použiť aj komerčne pri uvedení zdroja <a class="cite" href="literatura.html#zdroj16" title="Zdroj [16]">[16]</a>.</p>
+
+  <div class="table-wrap">
+  <table>
+    <caption>Tabuľka 1: Najväčší poskytovatelia údajov na portáli <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a></caption>
+    <thead><tr><th scope="col">Poskytovateľ</th><th scope="col" class="num">Počet položiek</th></tr></thead>
+    <tbody>
+      <tr><td>Magistrát hlavného mesta SR Bratislavy</td><td class="num">284</td></tr>
+      <tr><td>Metropolitný inštitút Bratislavy</td><td class="num">263</td></tr>
+      <tr><td>Centrum vedecko-technických informácií SR</td><td class="num">70</td></tr>
+      <tr><td>Bratislavská vodárenská spoločnosť, a.s.</td><td class="num">15</td></tr>
+      <tr><td>Mestská polícia hlavného mesta SR Bratislavy</td><td class="num">15</td></tr>
+      <tr><td>Prírodovedecká fakulta Univerzity Komenského</td><td class="num">14</td></tr>
+      <tr><td>Ministerstvo vnútra SR</td><td class="num">13</td></tr>
+      <tr><td>Štatistický úrad SR</td><td class="num">10</td></tr>
+      <tr><td>Dopravný podnik Bratislava</td><td class="num">10</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="table-wrap">
+  <table>
+    <caption>Tabuľka 2: Najčastejšie témy (kľúčové slová) datasetov <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a></caption>
+    <thead><tr><th scope="col">Téma</th><th scope="col" class="num">Počet</th><th scope="col">Príklad datasetu</th></tr></thead>
+    <tbody>
+      <tr><td>Školstvo</td><td class="num">126</td><td>Rajonizácia základných škôl 2026/2027</td></tr>
+      <tr><td>Miestna ekonomika</td><td class="num">63</td><td>Vývoj počtu malých, stredných a veľkých podnikov 2010 – 2021</td></tr>
+      <tr><td>Životné prostredie</td><td class="num">49</td><td>Koncentrácia PM10 v ovzduší <a class="cite" href="literatura.html#zdroj14" title="Zdroj [14]">[14]</a></td></tr>
+      <tr><td>Doprava</td><td class="num">39</td><td>Cestovné poriadky MHD vo formáte GTFS <a class="cite" href="literatura.html#zdroj17" title="Zdroj [17]">[17]</a></td></tr>
+      <tr><td>Hospodárstvo a financie</td><td class="num">28</td><td>Faktúry Magistrátu hlavného mesta od roku 2011</td></tr>
+      <tr><td>Obyvatelia</td><td class="num">21</td><td>Vývoj počtu obyvateľov 2000 – 2021 <a class="cite" href="literatura.html#zdroj10" title="Zdroj [10]">[10]</a></td></tr>
+      <tr><td>Kultúra</td><td class="num">20</td><td>Registrovaní čitatelia v Mestskej knižnici v Bratislave</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Údaje sú dostupné hlavne cez rozhranie ArcGIS GeoServices REST API (733 položiek). Priamo na stiahnutie je 16 datasetov vo formátoch CSV, GeoJSON a KML a 17 ako ZIP. Väčšina položiek bola aktualizovaná v roku 2026, čo ukazuje, že portál je živý.</p>
+
+  <h2>Čo hovoria údaje: obyvatelia</h2>
+  <p>Podľa datasetu Metropolitného inštitútu Bratislavy <a class="cite" href="literatura.html#zdroj10" title="Zdroj [10]">[10]</a> mala Bratislava na konci roka 2021 <strong>475 577 obyvateľov</strong>. Skok oproti roku 2020 (440 948) nie je náhly prílev ľudí – sčítanie 2021 započítalo aj tých, ktorí v meste žijú, ale nemajú tu trvalý pobyt. Podobné zlomy vidno aj po sčítaniach 2001 a 2011.</p>
+  <figure>
+    <img src="images/graf_obyvatelia.png" alt="Čiarový graf počtu obyvateľov Bratislavy 2000 až 2021, s poklesom v roku 2011 na 413 192 a nárastom v roku 2021 na 475 577" width="960" height="480">
+    <figcaption>Graf 1: Vývoj počtu obyvateľov Bratislavy, vlastné spracovanie podľa <a class="cite" href="literatura.html#zdroj10" title="Zdroj [10]">[10]</a></figcaption>
+  </figure>
+
+  <div class="table-wrap">
+  <table>
+    <caption>Tabuľka 3: Počet obyvateľov okresov Bratislavy <a class="cite" href="literatura.html#zdroj11" title="Zdroj [11]">[11]</a></caption>
+    <thead><tr><th scope="col">Okres</th><th scope="col" class="num">2000</th><th scope="col" class="num">2011</th><th scope="col" class="num">2021</th><th scope="col" class="num">Zmena 2000 – 2021</th></tr></thead>
+    <tbody>
+      <tr><td>Bratislava I</td><td class="num">45 687</td><td class="num">38 788</td><td class="num">46 432</td><td class="num up">+1,6 %</td></tr>
+      <tr><td>Bratislava II</td><td class="num">111 599</td><td class="num">109 136</td><td class="num">125 001</td><td class="num up">+12,0 %</td></tr>
+      <tr><td>Bratislava III</td><td class="num">63 400</td><td class="num">61 470</td><td class="num">76 694</td><td class="num up">+21,0 %</td></tr>
+      <tr><td>Bratislava IV</td><td class="num">98 303</td><td class="num">92 651</td><td class="num">105 154</td><td class="num up">+7,0 %</td></tr>
+      <tr><td>Bratislava V</td><td class="num">128 356</td><td class="num">111 147</td><td class="num">122 296</td><td class="num down">−4,7 %</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Najrýchlejšie rástol okres Bratislava III (Nové Mesto, Rača, Vajnory), kde vzniká veľa novej bytovej výstavby. Jediný okres s poklesom je Bratislava V (Petržalka, Jarovce, Rusovce, Čunovo).</p>
+
+  <h2>Čo hovoria údaje: zeleň a ovzdušie</h2>
+  <p>Magistrát zverejňuje aj počet vysadených stromov <a class="cite" href="literatura.html#zdroj12" title="Zdroj [12]">[12]</a>. Kým v roku 2016 mesto vysadilo 83 stromov, v roku 2021 to bolo už 1 856 – viac ako dvadsaťnásobok.</p>
+  <figure>
+    <img src="images/graf_stromy.png" alt="Stĺpcový graf vysadených stromov: 2016 83, 2017 128, 2018 532, 2019 735, 2020 1647, 2021 1856, 2022 1030" width="960" height="480">
+    <figcaption>Graf 2: Počet vysadených stromov, vlastné spracovanie podľa <a class="cite" href="literatura.html#zdroj12" title="Zdroj [12]">[12]</a></figcaption>
+  </figure>
+  <p>Kvalitu ovzdušia sledujú stanice Slovenského hydrometeorologického ústavu. Denný limit pre prachové častice PM10 (50 µg/m³) sa smie prekročiť najviac 35-krát za rok. Ešte v roku 2015 ho stanica Trnavské mýto prekročila 40-krát, v roku 2025 už len 6-krát <a class="cite" href="literatura.html#zdroj14" title="Zdroj [14]">[14]</a>. Priemerná ročná koncentrácia PM10 na Kamennom námestí sa od roku 2017 drží okolo 17 – 26 µg/m³, hlboko pod ročným limitom 40 µg/m³ <a class="cite" href="literatura.html#zdroj15" title="Zdroj [15]">[15]</a>.</p>
+  <figure>
+    <img src="images/graf_ovzdusie.png" alt="Čiarový graf počtu prekročení denného limitu PM10 na štyroch staniciach 2015 až 2025, všetky klesajú hlboko pod hranicu 35" width="960" height="480">
+    <figcaption>Graf 3: Prekročenia denného limitu PM10, vlastné spracovanie podľa <a class="cite" href="literatura.html#zdroj14" title="Zdroj [14]">[14]</a></figcaption>
+  </figure>
+
+  <nav class="pager" aria-label="Ďalšia a predchádzajúca stránka">
+    <a href="uvod.html">&larr; Úvod</a>
+    <a href="future.html">Budúcnosť &rarr;</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Semestrálny projekt &middot; Autorka: Kadirbek Nuray Altynbekqyzy &middot; <a href="mailto:nuray.kadirbek@student.tuke.sk">nuray.kadirbek@student.tuke.sk</a></p>
+    <p>Údaje: <a href="https://data.bratislava.sk/">data.bratislava.sk</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY 4.0</a> &middot; Posledná aktualizácia: 16. 12. 2026</p>
+  </div>
+</footer>
+</body>
+</html>

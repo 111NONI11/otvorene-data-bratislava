@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kadirbek Nuray Altynbekqyzy">
+  <meta name="description" content="Semestrálny projekt o portáli otvorených dát hlavného mesta Bratislavy data.bratislava.sk">
+  <title>Budúcnosť | Otvorené dáta Bratislavy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">{ }</span> Otvorené dáta Bratislavy</a>
+    <nav aria-label="Hlavná navigácia">
+    <ul class="menu">
+      <li><a href="index.html">Domov</a></li>
+      <li><a href="uvod.html">Úvod</a></li>
+      <li><a href="stav.html">Súčasný stav</a></li>
+      <li><a href="future.html" class="active" aria-current="page">Budúcnosť</a></li>
+      <li><a href="zaver.html">Záver</a></li>
+      <li><a href="literatura.html">Literatúra</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Budúcnosť</h1>
+  <p class="lead">Kam sa Bratislava a jej otvorené dáta posúvajú: prognózy do roku 2050, nové povinnosti z EÚ a možnosti, ako portál ďalej rozvíjať.</p>
+  <h2>Bratislava 2050 v číslach</h2>
+  <p>Najväčšia skupina datasetov na portáli (240 položiek) patrí k dokumentu <strong>Bratislava 2050</strong>, v ktorom Metropolitný inštitút Bratislavy modeluje budúci vývoj mesta <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a>. Prognóza počtu obyvateľov počíta s piatimi scenármi <a class="cite" href="literatura.html#zdroj13" title="Zdroj [13]">[13]</a>:</p>
+  <figure>
+    <img src="images/graf_prognoza.png" alt="Čiarový graf piatich scenárov počtu obyvateľov do roku 2050: od 431 427 pri nulovej migrácii po 595 117 pri veľmi vysokom scenári" width="960" height="480">
+    <figcaption>Graf 4: Prognóza počtu obyvateľov podľa scenárov, vlastné spracovanie podľa <a class="cite" href="literatura.html#zdroj13" title="Zdroj [13]">[13]</a></figcaption>
+  </figure>
+
+  <div class="table-wrap">
+  <table>
+    <caption>Tabuľka 4: Prognózovaný počet obyvateľov Bratislavy <a class="cite" href="literatura.html#zdroj13" title="Zdroj [13]">[13]</a></caption>
+    <thead><tr><th scope="col">Scenár</th><th scope="col" class="num">2022</th><th scope="col" class="num">2030</th><th scope="col" class="num">2040</th><th scope="col" class="num">2050</th></tr></thead>
+    <tbody>
+      <tr><td>Nulová migrácia</td><td class="num">475 617</td><td class="num">466 504</td><td class="num">445 582</td><td class="num">431 427</td></tr>
+      <tr><td>Nízky</td><td class="num">477 074</td><td class="num">478 706</td><td class="num">471 131</td><td class="num">469 888</td></tr>
+      <tr class="highlight"><td>Stredný</td><td class="num">477 448</td><td class="num">487 770</td><td class="num">498 886</td><td class="num">518 777</td></tr>
+      <tr><td>Vysoký</td><td class="num">477 718</td><td class="num">496 200</td><td class="num">524 328</td><td class="num">561 196</td></tr>
+      <tr><td>Veľmi vysoký</td><td class="num">478 269</td><td class="num">504 969</td><td class="num">544 856</td><td class="num">595 117</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Zaujímavý je scenár <em>nulovej migrácie</em>: bez prisťahovalcov by počet obyvateľov klesal. Rast Bratislavy teda stojí takmer výlučne na ľuďoch, ktorí sa do mesta presťahujú. Pre mesto to znamená plánovať nové škôlky, školy, byty aj dopravu – a práve na to slúžia otvorené údaje, ktoré môžu využiť aj mestské časti, developeri či verejnosť.</p>
+
+  <h2>Nové povinnosti z Európskej únie</h2>
+  <p>Vykonávacie nariadenie (EÚ) 2023/138 určuje <strong>súbory údajov s vysokou hodnotou</strong> – geopriestorové, štatistické, meteorologické, údaje o životnom prostredí, mobilite a spoločnostiach. Verejné inštitúcie ich musia zverejňovať bezplatne, v strojovo čitateľnej podobe a cez API <a class="cite" href="literatura.html#zdroj6" title="Zdroj [6]">[6]</a>. Bratislava má veľkú časť takýchto údajov už dnes – napríklad cestovné poriadky MHD vo formáte GTFS <a class="cite" href="literatura.html#zdroj17" title="Zdroj [17]">[17]</a>, ktorý používajú aplikácie na plánovanie ciest <a class="cite" href="literatura.html#zdroj21" title="Zdroj [21]">[21]</a>.</p>
+
+  <h2>Čo by portál mohol zlepšiť</h2>
+  <ul>
+    <li><strong>Viac priamo stiahnuteľných súborov.</strong> Len 16 datasetov ponúka CSV; ostatné vyžadujú prácu s mapovým API, čo je pre bežného používateľa náročné.</li>
+    <li><strong>Údaje v reálnom čase.</strong> Napríklad obsadenosť parkovísk, poloha vozidiel MHD alebo aktuálne merania ovzdušia.</li>
+    <li><strong>Prepojenie s národným a európskym katalógom.</strong> Metadáta vo formáte DCAT <a class="cite" href="literatura.html#zdroj2" title="Zdroj [2]">[2]</a> umožňujú automatický zber do <a href="https://data.slovensko.sk/">data.slovensko.sk</a> <a class="cite" href="literatura.html#zdroj7" title="Zdroj [7]">[7]</a> a <a href="https://data.europa.eu/">data.europa.eu</a> <a class="cite" href="literatura.html#zdroj8" title="Zdroj [8]">[8]</a>.</li>
+    <li><strong>Pravidelná aktualizácia.</strong> Niektoré datasety končia rokom 2020 alebo 2022 (napr. výsadba stromov <a class="cite" href="literatura.html#zdroj12" title="Zdroj [12]">[12]</a>); priebežné dopĺňanie by z nich urobilo užitočný nástroj na sledovanie cieľov mesta.</li>
+  </ul>
+
+  <nav class="pager" aria-label="Ďalšia a predchádzajúca stránka">
+    <a href="stav.html">&larr; Súčasný stav</a>
+    <a href="zaver.html">Záver &rarr;</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Semestrálny projekt &middot; Autorka: Kadirbek Nuray Altynbekqyzy &middot; <a href="mailto:nuray.kadirbek@student.tuke.sk">nuray.kadirbek@student.tuke.sk</a></p>
+    <p>Údaje: <a href="https://data.bratislava.sk/">data.bratislava.sk</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY 4.0</a> &middot; Posledná aktualizácia: 16. 12. 2026</p>
+  </div>
+</footer>
+</body>
+</html>
